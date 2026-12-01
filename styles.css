@@ -358,3 +358,12 @@ textarea { resize: vertical; min-height: 120px; }
 .hgw-dots button{width:6px;height:6px;border-radius:50%;border:0;background:rgba(255,255,255,.4);padding:0;cursor:pointer;transition:.25s}
 .hgw-dots button.on{background:#fff;width:16px;border-radius:4px}
 .hgw-more{font-weight:600;font-size:.8rem;color:#fff;white-space:nowrap}
+
+/* FAQ */
+.faq-list { max-width: 860px; margin: 0; display: grid; gap: 12px; }
+.faq-item { background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+.faq-item summary { cursor: pointer; list-style: none; padding: 18px 52px 18px 22px; font-weight: 600; color: var(--ink); position: relative; font-size: 1.05rem; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); font-size: 1.5rem; color: var(--accent); line-height: 1; }
+.faq-item[open] summary::after { content: "\2212"; }
+.faq-item p { margin: 0; padding: 0 22px 20px; color: var(--muted); line-height: 1.65; }
