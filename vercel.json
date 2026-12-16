@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/", "has": [{ "type": "host", "value": "pegasus-bay-automotive-demo.vercel.app" }], "destination": "https://pegasusbayautomotive.co.nz/", "permanent": true },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "pegasus-bay-automotive-demo.vercel.app" }], "destination": "https://pegasusbayautomotive.co.nz/:path*", "permanent": true }
+  ]
+}
