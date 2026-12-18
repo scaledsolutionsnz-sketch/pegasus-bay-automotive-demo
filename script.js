@@ -48,8 +48,6 @@ document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
   if(w){w.addEventListener('mouseenter',function(){if(timer){clearInterval(timer);timer=null;}});w.addEventListener('mouseleave',restart);}
 })();
 
-// Gmail-compose email buttons
-document.querySelectorAll('a[data-gmail]').forEach(function(a){var to=a.getAttribute('data-user')+'@'+a.getAttribute('data-domain');var su=a.getAttribute('data-su')||'';var body=a.getAttribute('data-body')||'';a.href='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(to)+'&su='+su+'&body='+body;a.target='_blank';a.rel='noopener';});
 
 // hero review widget rotation
 (function(){var gr=document.getElementById('gwSlides');if(!gr||!gr.querySelector('.hgw-slide'))return;var revs=gr.querySelectorAll('.hgw-slide'),dw=document.getElementById('gwDots');var n=revs.length,cur=0,t=null,dots=[];if(dw){dw.innerHTML='';for(var k=0;k<n;k++){(function(x){var b=document.createElement('button');b.type='button';b.addEventListener('click',function(){go(x);st();});dw.appendChild(b);dots.push(b);})(k);}}function go(x){revs[cur].classList.remove('active');if(dots[cur])dots[cur].classList.remove('on');cur=(x+n)%n;revs[cur].classList.add('active');if(dots[cur])dots[cur].classList.add('on');}function start(){t=setInterval(function(){go(cur+1);},4500);}function st(){if(t)clearInterval(t);start();}go(0);start();})();
